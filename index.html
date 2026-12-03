@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Khidmat Teknikal ICT | Meja Bantuan & Sokongan</title>
+    
+    <!-- Muat turun Tailwind CSS melalui CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fon Google: Inter untuk reka bentuk moden dan kemas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Ikon FontAwesome untuk elemen visual -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Konfigurasi tema Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- ==================== 1. HEADER & NAVIGASI ==================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Nama Sistem -->
+                <a href="#utama" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 bg-brand-600 text-white rounded-xl flex items-center justify-center shadow-md group-hover:bg-brand-700 transition">
+                        <i class="fa-solid fa-headset text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-bold text-slate-900 leading-none">ICT Helpdesk</span>
+                        <span class="block text-xs font-medium text-brand-600 mt-1">Sistem Khidmat Teknikal</span>
+                    </div>
+                </a>
+
+                <!-- Menu Navigasi Desktop -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#utama" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Utama</a>
+                    <a href="#perkhidmatan" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Perkhidmatan</a>
+                    <a href="#proses" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Cara Aduan</a>
+                    <a href="#faq" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Soalan Lazim</a>
+                    <a href="#hubungi" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition">Hubungi</a>
+                    <a href="#borang-aduan" class="px-5 py-2.5 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold rounded-xl shadow-sm hover:shadow transition flex items-center gap-2">
+                        <i class="fa-solid fa-paper-plane text-xs"></i> Buat Aduan
+                    </a>
+                </nav>
+
+                <!-- Butang Menu Mudah Alih (Mobile Hamburger) -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" class="p-2 rounded-xl text-slate-600 hover:text-brand-600 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mudah Alih -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#utama" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Utama</a>
+            <a href="#perkhidmatan" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Perkhidmatan</a>
+            <a href="#proses" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Cara Aduan</a>
+            <a href="#faq" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Soalan Lazim</a>
+            <a href="#hubungi" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Hubungi</a>
+            <div class="pt-2">
+                <a href="#borang-aduan" class="block w-full text-center px-4 py-3 bg-brand-600 text-white font-semibold rounded-xl shadow">
+                    Buat Aduan Sekarang
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="utama" class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-brand-900 to-slate-900 text-white py-20 lg:py-28">
+        <!-- Corak Latar Belakang Halus -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-500 blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-cyan-400 blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Teks Utama Hero -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-800/80 border border-brand-500/30 text-brand-200 text-xs sm:text-sm font-medium mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Status Sistem: Semua Rangkaian & Pelayan Beroperasi Normal
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+                        Sokongan Teknikal ICT <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Pantas, Cekap & Profesional</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-300 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Menghadapi masalah komputer, gangguan rangkaian Wi-Fi, perisian, atau akses sistem dalaman? Salurkan aduan anda terus kepada pasukan juruteknik kami untuk tindakan segera.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#borang-aduan" class="px-7 py-4 bg-brand-600 hover:bg-brand-500 text-white font-semibold rounded-xl shadow-lg shadow-brand-600/30 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-wrench"></i> Hantar Aduan Teknikal
+                        </a>
+                        <a href="#perkhidmatan" class="px-7 py-4 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold rounded-xl transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-layer-group"></i> Lihat Skop Khidmat
+                        </a>
+                    </div>
+
+                    <!-- Statistik Ringkas -->
+                    <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-white">&lt; 30m</p>
+                            <p class="text-xs text-slate-400 mt-1">Purata Respon Awal</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-cyan-400">98.5%</p>
+                            <p class="text-xs text-slate-400 mt-1">Kadar Penyelesaian</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-bold text-white">5 Hari</p>
+                            <p class="text-xs text-slate-400 mt-1">Sokongan Meja Bantuan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad Ilustrasi / Panel Status Teknikal -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-800/80 backdrop-blur-md border border-slate-700 p-6 sm:p-8 rounded-2xl shadow-2xl">
+                        <div class="flex items-center justify-between pb-4 mb-6 border-b border-slate-700">
+                            <div class="flex items-center gap-3">
+                                <div class="w-3 h-3 rounded-full bg-rose-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-amber-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+                            </div>
+                            <span class="text-xs font-mono text-slate-400">ICT-HELPDESK-PORTAL</span>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-700/80 flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-wifi"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-sm font-semibold text-white">Rangkaian & Internet</h3>
+                                    <p class="text-xs text-slate-400 mt-0.5">Kestabilan sambungan LAN, Wi-Fi Pejabat & VPN.</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-700/80 flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-laptop-medical"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-sm font-semibold text-white">Baik Pulih Perkakasan</h3>
+                                    <p class="text-xs text-slate-400 mt-0.5">PC, Laptop, Pencetak (Printer), Pengimbas & Projektor.</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-slate-900/70 border border-slate-700/80 flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-sm font-semibold text-white">Akaun & Keselamatan Siber</h3>
+                                    <p class="text-xs text-slate-400 mt-0.5">Set semula kata laluan e-mel, antivirus & sistem dalaman.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. PERKHIDMATAN ICT ==================== -->
+    <section id="perkhidmatan" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Skop Bantuan Kami</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Perkhidmatan Teknikal ICT</h2>
+                <p class="text-slate-600">Kami menyediakan pelbagai bantuan teknikal menyeluruh bagi memastikan kelancaran tugasan harian seluruh warga organisasi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Kad 1 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-300 hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-desktop"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Penyelenggaraan Perkakasan</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Diagnosis dan baik pulih komputer meja (PC), komputer riba, monitor, pencetak rangkaian, pengimbas serta penggantian komponen rosak.
+                    </p>
+                </div>
+
+                <!-- Kad 2 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-300 hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <i class="fa-brands fa-windows"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Perisian & Sistem Operasi</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Pemasangan perisian rasmi (Microsoft Office, Adobe, Antivirus), kemas kini Windows/macOS serta penyelesaian ralat aplikasi kerja.
+                    </p>
+                </div>
+
+                <!-- Kad 3 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-300 hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Rangkaian & Internet / Wi-Fi</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Penyelesaian masalah sambungan internet perlahan, port rangkaian (LAN) rosak, akses Wi-Fi korporat dan konfigurasi VPN.
+                    </p>
+                </div>
+
+                <!-- Kad 4 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-300 hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Akaun E-mel & Sistem Dalaman</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Pendaftaran akaun staf baharu, set semula kata laluan (reset password), konfigurasi e-mel rasmi dan masalah log masuk portal dalaman.
+                    </p>
+                </div>
+
+                <!-- Kad 5 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-300 hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Peminjaman Peralatan ICT</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Permohonan pinjaman sementara komputer riba, projektor LCD, sistem PA mudah alih dan peralatan sidang video untuk mesyuarat/kursus.
+                    </p>
+                </div>
+
+                <!-- Kad 6 -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-300 hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-5 group-hover:bg-brand-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Keselamatan & Sandaran Data</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Pembersihan perisian hasad (malware/ransomware), bantuan pemulihan fail terpadam dan khidmat nasihat keselamatan maklumat.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. PROSES / CARA MEMBUAT ADUAN ==================== -->
+    <section id="proses" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Aliran Kerja</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Bagaimana Proses Aduan Berjalan?</h2>
+                <p class="text-slate-600">Empat langkah mudah dan telus dari saat anda menghantar aduan sehingga masalah anda selesai sepenuhnya.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Langkah 1 -->
+                <div class="relative bg-white p-6 rounded-2xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-12 h-12 mx-auto bg-brand-600 text-white font-bold text-lg rounded-full flex items-center justify-center mb-4 shadow-md">1</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Isi Borang Aduan</h3>
+                    <p class="text-sm text-slate-600">Lengkapkan butiran diri, lokasi dan penerangan masalah teknikal pada borang di bawah.</p>
+                </div>
+
+                <!-- Langkah 2 -->
+                <div class="relative bg-white p-6 rounded-2xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-12 h-12 mx-auto bg-brand-600 text-white font-bold text-lg rounded-full flex items-center justify-center mb-4 shadow-md">2</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Penghantaran E-mel</h3>
+                    <p class="text-sm text-slate-600">Maklumat aduan dihantar terus ke peti masuk e-mel pasukan Meja Bantuan ICT untuk semakan.</p>
+                </div>
+
+                <!-- Langkah 3 -->
+                <div class="relative bg-white p-6 rounded-2xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-12 h-12 mx-auto bg-brand-600 text-white font-bold text-lg rounded-full flex items-center justify-center mb-4 shadow-md">3</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Tindakan Teknikal</h3>
+                    <p class="text-sm text-slate-600">Juruteknik akan menghubungi anda melalui kawalan jauh (remote) atau hadir ke lokasi meja anda.</p>
+                </div>
+
+                <!-- Langkah 4 -->
+                <div class="relative bg-white p-6 rounded-2xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-12 h-12 mx-auto bg-emerald-600 text-white font-bold text-lg rounded-full flex items-center justify-center mb-4 shadow-md">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Selesai & Pengesahan</h3>
+                    <p class="text-sm text-slate-600">Masalah diselesaikan, diuji bersama pengguna dan rekod tiket ditutup secara rasmi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. SOALAN LAZIM (FAQ ACCORDION) ==================== -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Bantuan Kendiri</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Soalan Lazim (FAQ)</h2>
+                <p class="text-slate-600">Semak penyelesaian pantas bagi masalah teknikal yang sering berlaku sebelum menghantar aduan.</p>
+            </div>
+
+            <div class="space-y-4" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-semibold text-slate-900">
+                        <span>1. Komputer saya tidak dapat menyambung ke internet, apa yang perlu saya buat?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Pastikan kabel rangkaian (LAN) di belakang CPU terpasang kemas dan lampu penunjuk berkelip. Jika menggunakan Wi-Fi, cuba tutup (Off) dan hidupkan semula (On) fungsi Wi-Fi atau mulakan semula (Restart) komputer anda. Jika masih gagal, sila hantar aduan di bawah.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-semibold text-slate-900">
+                        <span>2. Saya terlupa kata laluan e-mel rasmi / sistem dalaman. Bagaimana untuk set semula?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Sila isi Borang Aduan Teknikal dengan memilih kategori <strong>"Akaun E-mel & Sistem Dalaman"</strong>. Nyatakan ID Staf dan alamat e-mel anda. Pihak pentadbir sistem akan menetapkan kata laluan sementara dalam tempoh 30 minit waktu bekerja.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-semibold text-slate-900">
+                        <span>3. Pencetak (Printer) menunjukkan status "Offline" atau kertas tersangkut.</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Periksa sama ada suis pencetak telah dihidupkan dan kabel USB/Rangkaian bersambung. Jika kertas tersangkut, jangan tarik secara paksa; buka penutup pencetak dengan cermat atau hubungi juruteknik ICT supaya komponen roller tidak rosak.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-semibold text-slate-900">
+                        <span>4. Berapa awal saya perlu memohon pinjaman peralatan ICT (Laptop/Projektor)?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Permohonan pinjaman peralatan ICT hendaklah dihantar sekurang-kurangnya <strong>2 hari bekerja</strong> sebelum tarikh program atau mesyuarat berlangsung bagi memastikan ketersediaan stok peralatan.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. BORANG ADUAN KE E-MEL ==================== -->
+    <section id="borang-aduan" class="py-20 bg-gradient-to-b from-slate-100 to-slate-200/70 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Hantar Tiket</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">Borang Aduan Khidmat Teknikal ICT</h2>
+                <p class="text-slate-600">Isi maklumat di bawah dengan lengkap. Butiran aduan akan dihantar terus ke e-mel pasukan sokongan teknikal kami.</p>
+            </div>
+
+            <!-- Kad Borang Utama -->
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+                <!-- Bar Atas Borang -->
+                <div class="bg-brand-700 px-6 sm:px-10 py-5 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-file-signature text-xl text-brand-200"></i>
+                        <span class="font-semibold text-base sm:text-lg">Borang Rasmi Meja Bantuan ICT</span>
+                    </div>
+                    <span class="text-xs bg-brand-800 px-3 py-1 rounded-full text-brand-100 w-fit">
+                        * Wajib diisi
+                    </span>
+                </div>
+
+                <!-- 
+                    ====================================================================
+                    ARAHAN KONFIGURASI E-MEL (PENTING UNTUK PEMILIK LAMAN WEB):
+                    Borang ini menggunakan perkhidmatan percuma FormSubmit.co (tanpa backend).
+                    E-mel penerima telah ditetapkan kepada: mnasirmunawir@gmail.com
+                    Kali pertama borang dihantar, sila buka e-mel anda dan klik pautan pengesahan 
+                    daripada FormSubmit untuk mengaktifkannya.
+                    ====================================================================
+                -->
+                <form id="ict-ticket-form" action="https://formsubmit.co/mnasirmunawir@gmail.com" method="POST" class="p-6 sm:p-10 space-y-6">
+                    
+                    <!-- Tetapan Tersembunyi FormSubmit -->
+                    <input type="hidden" name="_subject" value="ADUAN BARU: Sistem Khidmat Teknikal ICT">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <!-- Kotak Mesej Status (Ganti alert() untuk paparan lebih kemas) -->
+                    <div id="form-status-box" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+                    <!-- Baris 1: Nama Penuh & No. Staf -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nama" class="block text-sm font-semibold text-slate-700 mb-2">Nama Penuh Pengadu <span class="text-rose-500">*</span></label>
+                            <input type="text" id="nama" name="Nama_Penuh" required placeholder="Contoh: Ahmad bin Abdullah"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                        </div>
+                        <div>
+                            <label for="no_staf" class="block text-sm font-semibold text-slate-700 mb-2">No. Staf / ID Pengguna <span class="text-rose-500">*</span></label>
+                            <input type="text" id="no_staf" name="No_Staf_ID" required placeholder="Contoh: STF-1042"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+
+                    <!-- Baris 2: E-mel & No. Telefon / Sambungan -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-slate-700 mb-2">Alamat E-mel <span class="text-rose-500">*</span></label>
+                            <input type="email" id="email" name="Email_Pengadu" required placeholder="nama@organisasi.gov.my"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                        </div>
+                        <div>
+                            <label for="telefon" class="block text-sm font-semibold text-slate-700 mb-2">No. Telefon / Sambungan (Ext) <span class="text-rose-500">*</span></label>
+                            <input type="tel" id="telefon" name="No_Telefon_Sambungan" required placeholder="Contoh: 012-3456789 / Ext: 4412"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+
+                    <!-- Baris 3: Jabatan/Unit & Lokasi -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="jabatan" class="block text-sm font-semibold text-slate-700 mb-2">Jabatan / Bahagian / Unit <span class="text-rose-500">*</span></label>
+                            <input type="text" id="jabatan" name="Jabatan_Bahagian" required placeholder="Contoh: Bahagian Sumber Manusia"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                        </div>
+                        <div>
+                            <label for="lokasi" class="block text-sm font-semibold text-slate-700 mb-2">Lokasi Bilik / Aras <span class="text-rose-500">*</span></label>
+                            <input type="text" id="lokasi" name="Lokasi_Bilik" required placeholder="Contoh: Aras 3, Blok B, Meja 12"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+
+                    <!-- Baris 4: Kategori Masalah & Tahap Keutamaan -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="kategori" class="block text-sm font-semibold text-slate-700 mb-2">Kategori Masalah ICT <span class="text-rose-500">*</span></label>
+                            <select id="kategori" name="Kategori_Masalah" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                                <option value="" disabled selected>-- Sila Pilih Kategori --</option>
+                                <option value="Perkakasan (PC / Laptop / Printer)">Perkakasan (PC / Laptop / Printer)</option>
+                                <option value="Perisian & Sistem Operasi">Perisian & Sistem Operasi</option>
+                                <option value="Rangkaian, Internet & Wi-Fi">Rangkaian, Internet & Wi-Fi</option>
+                                <option value="Akaun E-mel & Sistem Dalaman">Akaun E-mel & Sistem Dalaman</option>
+                                <option value="Peminjaman Peralatan ICT">Peminjaman Peralatan ICT</option>
+                                <option value="Keselamatan Siber / Virus">Keselamatan Siber / Virus</option>
+                                <option value="Lain-lain Masalah Teknikal">Lain-lain Masalah Teknikal</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="keutamaan" class="block text-sm font-semibold text-slate-700 mb-2">Tahap Keutamaan <span class="text-rose-500">*</span></label>
+                            <select id="keutamaan" name="Tahap_Keutamaan" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white">
+                                <option value="Rendah (Pertanyaan / Permohonan Biasa)">Rendah (Pertanyaan / Permohonan Biasa)</option>
+                                <option value="Sederhana (Mengganggu Kerja Sebahagian)" selected>Sederhana (Mengganggu Kerja Sebahagian)</option>
+                                <option value="Tinggi (Kritikal / Kerja Terhenti Sepenuhnya)">Tinggi (Kritikal / Kerja Terhenti Sepenuhnya)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Baris 5: Penerangan Terperinci -->
+                    <div>
+                        <label for="penerangan" class="block text-sm font-semibold text-slate-700 mb-2">Penerangan Terperinci Masalah / No. Siri Aset <span class="text-rose-500">*</span></label>
+                        <textarea id="penerangan" name="Penerangan_Masalah" rows="4" required placeholder="Nyatakan gejala kerosakan, mesej ralat (error message) yang dipaparkan, atau nombor tag aset komputer anda..."
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition text-slate-800 bg-slate-50 focus:bg-white"></textarea>
+                    </div>
+
+                    <!-- Butang Hantar & Alternatif Mailto -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <button type="submit" id="submit-btn" class="w-full sm:w-auto px-8 py-4 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl shadow-lg shadow-brand-600/25 transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Hantar Aduan ke E-mel</span>
+                        </button>
+
+                        <!-- Butang Alternatif Buka Aplikasi E-mel Terus -->
+                        <button type="button" id="mailto-fallback-btn" class="w-full sm:w-auto px-5 py-3.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold rounded-xl border border-slate-300 transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Buka Aplikasi E-mel (Outlook/Mail)</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER & MAKLUMAT PERHUBUNGAN ==================== -->
+    <footer id="hubungi" class="bg-slate-900 text-slate-300 pt-16 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                <!-- Kolum 1: Info Sistem -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-brand-600 text-white rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-headset text-lg"></i>
+                        </div>
+                        <span class="text-xl font-bold text-white">Sistem Khidmat Teknikal ICT</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md mb-6">
+                        Bahagian Pengurusan Maklumat & Teknologi (BPMT). Komited memberikan sokongan infrastruktur digital yang selamat, berdaya tahan dan responsif untuk kecemerlangan penyampaian perkhidmatan.
+                    </p>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-slate-300">
+                        <i class="fa-solid fa-phone-volume text-amber-400"></i>
+                        <span>Talian Kecemasan Pelayan / Rangkaian: <strong class="text-white">Samb. 9911</strong></span>
+                    </div>
+                </div>
+
+                <!-- Kolum 2: Waktu Operasi -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Waktu Operasi Meja Bantuan</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex justify-between">
+                            <span>Isnin - Khamis:</span>
+                            <span class="text-slate-200 font-medium">8:00 PG - 5:00 PTG</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Jumaat:</span>
+                            <span class="text-slate-200 font-medium">8:00 PG - 12:15 TGH</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Jumaat (Petang):</span>
+                            <span class="text-slate-200 font-medium">2:45 PTG - 5:00 PTG</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Sabtu, Ahad & Cuti:</span>
+                            <span class="text-rose-400 font-medium">Tutup (Kecemasan Sahaja)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Kolum 3: Lokasi & Hubungi -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">Hubungi Unit ICT</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-brand-500 mt-1"></i>
+                            <span>Aras 1, Blok Pentadbiran Utama, Unit Teknologi Maklumat.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-brand-500"></i>
+                            <span>03-8888 1234 (Samb. 4000)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-brand-500"></i>
+                            <span>mnasirmunawir@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Unit Khidmat Teknikal ICT. Hak Cipta Terpelihara.</p>
+                <div class="flex space-x-6">
+                    <a href="#utama" class="hover:text-slate-300 transition">Utama</a>
+                    <a href="#perkhidmatan" class="hover:text-slate-300 transition">Perkhidmatan</a>
+                    <a href="#borang-aduan" class="hover:text-slate-300 transition">Borang Aduan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SKRIP INTERAKTIF JAVASCRIPT ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Kawalan Menu Mudah Alih (Mobile Navigation)
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                // Tutup menu selepas pautan diklik
+                mobileMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // 2. Kawalan Accordion Soalan Lazim (FAQ)
+            const faqButtons = document.querySelectorAll('.faq-btn');
+            faqButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('i');
+                    
+                    // Tutup accordion lain yang terbuka (pilihan kemas)
+                    document.querySelectorAll('.faq-content').forEach(otherContent => {
+                        if (otherContent !== content && !otherContent.classList.contains('hidden')) {
+                            otherContent.classList.add('hidden');
+                            otherContent.previousElementSibling.querySelector('i').classList.remove('rotate-180');
+                        }
+                    });
+
+                    // Buka atau tutup item yang diklik
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+
+            // 3. Pengurusan Penghantaran Borang melalui AJAX (FormSubmit) & Alternatif Mailto
+            const form = document.getElementById('ict-ticket-form');
+            const statusBox = document.getElementById('form-status-box');
+            const submitBtn = document.getElementById('submit-btn');
+            const mailtoBtn = document.getElementById('mailto-fallback-btn');
+
+            // Fungsi memaparkan mesej status tanpa menggunakan alert()
+            function showStatusMessage(type, message) {
+                statusBox.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800', 'border-emerald-200', 'bg-rose-50', 'text-rose-800', 'border-rose-200', 'bg-blue-50', 'text-blue-800', 'border-blue-200');
+                statusBox.classList.add('border');
+
+                if (type === 'success') {
+                    statusBox.classList.add('bg-emerald-50', 'text-emerald-800', 'border-emerald-200');
+                    statusBox.innerHTML = `<div class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-600 text-lg"></i><span>${message}</span></div>`;
+                } else if (type === 'error') {
+                    statusBox.classList.add('bg-rose-50', 'text-rose-800', 'border-rose-200');
+                    statusBox.innerHTML = `<div class="flex items-center gap-3"><i class="fa-solid fa-circle-exclamation text-rose-600 text-lg"></i><span>${message}</span></div>`;
+                } else {
+                    statusBox.classList.add('bg-blue-50', 'text-blue-800', 'border-blue-200');
+                    statusBox.innerHTML = `<div class="flex items-center gap-3"><i class="fa-solid fa-spinner fa-spin text-blue-600 text-lg"></i><span>${message}</span></div>`;
+                }
+                
+                statusBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+
+            // Hantar borang menggunakan AJAX FormSubmit supaya pengguna kekal di halaman
+            if (form) {
+                form.addEventListener('submit', async function (e) {
+                    e.preventDefault();
+
+                    const originalBtnHTML = submitBtn.innerHTML;
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>Sedang Menghantar...</span>`;
+                    showStatusMessage('loading', 'Sila tunggu sebentar, aduan anda sedang dihantar ke e-mel Meja Bantuan ICT...');
+
+                    // Bina URL AJAX FormSubmit berdasarkan atribut action borang
+                    const actionUrl = form.getAttribute('action').replace('formsubmit.co/', 'formsubmit.co/ajax/');
+                    const formData = new FormData(form);
+
+                    try {
+                        const response = await fetch(actionUrl, {
+                            method: 'POST',
+                            body: formData,
+                            headers: {
+                                'Accept': 'application/json'
+                            }
+                        });
+
+                        const result = await response.json();
+
+                        if (response.ok && (result.success === "true" || result.success === true)) {
+                            showStatusMessage('success', 'Aduan anda berjaya dihantar ke e-mel pasukan ICT! Juruteknik kami akan menghubungi anda dalam masa terdekat.');
+                            form.reset();
+                        } else {
+                            // Jika e-mel belum diaktifkan di FormSubmit atau ralat pelayan
+                            showStatusMessage('error', 'Penghantaran automatik memerlukan pengesahan e-mel penerima kali pertama. Anda juga boleh klik butang "Buka Aplikasi E-mel" di sebelah untuk menghantar terus.');
+                        }
+                    } catch (error) {
+                        showStatusMessage('error', 'Ralat sambungan rangkaian berlaku. Sila gunakan butang "Buka Aplikasi E-mel" atau hubungi sambungan kecemasan ICT.');
+                    } finally {
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnHTML;
+                    }
+                });
+            }
+
+            // Butang Alternatif: Buka klien e-mel lalai pengguna (Outlook / Gmail / Mail) dengan maklumat yang telah diisi
+            if (mailtoBtn) {
+                mailtoBtn.addEventListener('click', () => {
+                    const nama = document.getElementById('nama').value.trim() || '-';
+                    const noStaf = document.getElementById('no_staf').value.trim() || '-';
+                    const email = document.getElementById('email').value.trim() || '-';
+                    const telefon = document.getElementById('telefon').value.trim() || '-';
+                    const jabatan = document.getElementById('jabatan').value.trim() || '-';
+                    const lokasi = document.getElementById('lokasi').value.trim() || '-';
+                    const kategori = document.getElementById('kategori').value || 'Umum';
+                    const keutamaan = document.getElementById('keutamaan').value || 'Sederhana';
+                    const penerangan = document.getElementById('penerangan').value.trim() || '-';
+
+                    // Ekstrak e-mel penerima daripada action borang
+                    const formAction = form.getAttribute('action');
+                    const recipientEmail = formAction.split('formsubmit.co/')[1] || 'mnasirmunawir@gmail.com';
+
+                    const subject = encodeURIComponent(`[Aduan ICT - ${keutamaan.split(' ')[0]}] ${kategori} - ${nama}`);
+                    const body = encodeURIComponent(
+                        `Salam Sejahtera Pasukan Meja Bantuan ICT,\n\n` +
+                        `Berikut adalah butiran aduan khidmat teknikal untuk tindakan pihak tuan/puan:\n\n` +
+                        `• Nama Penuh: ${nama}\n` +
+                        `• No. Staf / ID: ${noStaf}\n` +
+                        `• E-mel Pengadu: ${email}\n` +
+                        `• No. Telefon / Sambungan: ${telefon}\n` +
+                        `• Jabatan / Bahagian: ${jabatan}\n` +
+                        `• Lokasi / Aras: ${lokasi}\n` +
+                        `• Kategori Masalah: ${kategori}\n` +
+                        `• Tahap Keutamaan: ${keutamaan}\n\n` +
+                        `Penerangan Masalah:\n${penerangan}\n\n` +
+                        `Sekian, terima kasih.`
+                    );
+
+                    window.location.href = `mailto:${recipientEmail}?subject=${subject}&body=${body}`;
+                });
+            }
+        });
+    </script>
+</body>
+</html>
