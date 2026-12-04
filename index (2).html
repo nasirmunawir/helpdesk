@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meja Bantuan & Khidmat Teknikal ICT | Jabatan Kerajaan Tempatan (JKT)</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fon Rasmi Korporat: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Ikon FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Konfigurasi Warna Korporat Jabatan Kerajaan (Navy & Gold) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        jkt: {
+                            navy: '#0F2942',
+                            royal: '#1E3A8A',
+                            blue: '#1D4ED8',
+                            light: '#EFF6FF',
+                            gold: '#D97706',
+                            goldDark: '#B45309',
+                            goldLight: '#FEF3C7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Corak grid seni bina halus untuk bahagian Hero rasmi */
+        .gov-grid-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-jkt-royal selection:text-white">
+
+    <!-- ==================== 1. BAR UTILITI RASMI ATAS ==================== -->
+    <div class="bg-jkt-navy text-slate-200 text-xs border-b border-slate-700/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 font-medium tracking-wide text-center sm:text-left">
+                <span class="w-2 h-2 rounded-full bg-jkt-gold inline-block shrink-0"></span>
+                <span>PORTAL RASMI MEJA BANTUAN TEKNIKAL ICT | BAHAGIAN TEKNOLOGI MAKLUMAT</span>
+            </div>
+            <div class="flex items-center gap-4 text-slate-300">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-jkt-gold"></i>
+                    Isnin - Jumaat: 8.00 Pagi - 5.00 Petang
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. HEADER & NAVIGASI UTAMA ==================== -->
+    <header class="sticky top-0 z-50 bg-white border-b-2 border-jkt-gold shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 sm:h-24">
+                
+                <!-- Identiti Rasmi JKT / KPKT -->
+                <a href="#utama" class="flex items-center gap-3.5 group">
+                    <!-- Lambang Korporat SVG Rasmi -->
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-jkt-navy border-2 border-jkt-gold/80 flex items-center justify-center shadow-md shrink-0 group-hover:bg-jkt-royal transition">
+                        <svg class="w-8 h-8 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+                            <path d="M9 12l2 2 4-4"/>
+                            <path d="M12 6v2"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-heading text-sm sm:text-base lg:text-lg font-extrabold text-jkt-navy tracking-tight leading-tight uppercase">
+                            Jabatan Kerajaan Tempatan (JKT)
+                        </span>
+                        <span class="block text-xs sm:text-sm font-medium text-slate-600 mt-0.5">
+                            Kementerian Perumahan dan Kerajaan Tempatan
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Menu Navigasi Desktop -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="#utama" class="text-sm font-semibold text-slate-700 hover:text-jkt-royal transition">Utama</a>
+                    <a href="#perkhidmatan" class="text-sm font-semibold text-slate-700 hover:text-jkt-royal transition">Perkhidmatan ICT</a>
+                    <a href="#sla" class="text-sm font-semibold text-slate-700 hover:text-jkt-royal transition">Piagam Pelanggan / SLA</a>
+                    <a href="#faq" class="text-sm font-semibold text-slate-700 hover:text-jkt-royal transition">Soalan Lazim</a>
+                    <a href="#borang-aduan" class="text-sm font-semibold text-slate-700 hover:text-jkt-royal transition">Borang Aduan</a>
+                    <a href="#borang-aduan" class="px-5 py-2.5 bg-jkt-royal hover:bg-jkt-navy text-white text-sm font-semibold rounded-xl border border-jkt-gold/40 shadow-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-file-pen text-amber-400"></i>
+                        <span>Hantar Aduan ICT</span>
+                    </a>
+                </nav>
+
+                <!-- Butang Menu Mudah Alih -->
+                <div class="lg:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-label="Buka Menu" class="p-2.5 rounded-xl text-jkt-navy hover:bg-slate-100 border border-slate-200 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mudah Alih -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#utama" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-jkt-light hover:text-jkt-royal">Utama</a>
+            <a href="#perkhidmatan" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-jkt-light hover:text-jkt-royal">Perkhidmatan ICT</a>
+            <a href="#sla" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-jkt-light hover:text-jkt-royal">Piagam Pelanggan / SLA</a>
+            <a href="#faq" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-jkt-light hover:text-jkt-royal">Soalan Lazim</a>
+            <a href="#borang-aduan" class="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-jkt-light hover:text-jkt-royal">Borang Aduan</a>
+            <div class="pt-2">
+                <a href="#borang-aduan" class="block w-full text-center px-5 py-3 bg-jkt-royal text-white text-sm font-bold rounded-xl shadow">
+                    Hantar Aduan ICT Sekarang
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 3. HERO SECTION KORPORAT ==================== -->
+    <section id="utama" class="relative bg-gradient-to-br from-jkt-navy via-[#133354] to-jkt-royal text-white overflow-hidden">
+        <!-- Latar Corak Seni Bina Halus -->
+        <div class="absolute inset-0 gov-grid-pattern opacity-60"></div>
+        <div class="absolute right-0 bottom-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Kolum Kiri: Tajuk & Pengenalan Rasmi -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-semibold mb-6">
+                        <i class="fa-solid fa-landmark"></i>
+                        <span>Jabatan Kerajaan Tempatan (JKT) • KPKT</span>
+                    </div>
+
+                    <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6">
+                        Sistem Meja Bantuan &amp; Khidmat Teknikal ICT
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Saluran rasmi aduan kerosakan perkakasan, gangguan rangkaian MyGov*Net, akses e-mel MyGovUC serta sokongan teknikal sistem aplikasi jabatan dan Pihak Berkuasa Tempatan (PBT).
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#borang-aduan" class="px-7 py-3.5 bg-jkt-gold hover:bg-jkt-goldDark text-white font-bold rounded-xl shadow-lg shadow-amber-900/30 transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-ticket"></i>
+                            <span>Daftar Tiket Aduan</span>
+                        </a>
+                        <a href="#faq" class="px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold rounded-xl transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-book-open"></i>
+                            <span>Semak Panduan Pantas</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolum Kanan: Panel Status Perkhidmatan & Sistem Utama -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-2xl shadow-2xl border-t-4 border-jkt-gold overflow-hidden">
+                        <div class="bg-slate-50 px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                <h2 class="font-heading font-bold text-sm text-jkt-navy uppercase tracking-wider">Status Infrastruktur ICT</h2>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                Beroperasi Normal
+                            </span>
+                        </div>
+
+                        <div class="p-6 space-y-3.5">
+                            <!-- Item Status 1 -->
+                            <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-jkt-light text-jkt-royal flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-network-wired"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-slate-900">Rangkaian Dalaman &amp; MyGov*Net</p>
+                                        <p class="text-xs text-slate-500">Sambungan Intranet &amp; VPN Rasmi</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold text-emerald-600 flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-check"></i> Aktif
+                                </span>
+                            </div>
+
+                            <!-- Item Status 2 -->
+                            <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-jkt-light text-jkt-royal flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-server"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-slate-900">Sistem Aplikasi e-PBT / OSC 3.0 Plus</p>
+                                        <p class="text-xs text-slate-500">Portal Perkhidmatan JKT &amp; PBT</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold text-emerald-600 flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-check"></i> Aktif
+                                </span>
+                            </div>
+
+                            <!-- Item Status 3 -->
+                            <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-jkt-light text-jkt-royal flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-envelope-circle-check"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-slate-900">E-mel Rasmi MyGovUC</p>
+                                        <p class="text-xs text-slate-500">Komunikasi Bersepadu Kerajaan</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold text-emerald-600 flex items-center gap-1">
+                                    <i class="fa-solid fa-circle-check"></i> Aktif
+                                </span>
+                            </div>
+
+                            <!-- Item Status 4 -->
+                            <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-jkt-light text-jkt-royal flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-computer"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-slate-900">Sokongan Perkakasan &amp; Aset</p>
+                                        <p class="text-xs text-slate-500">Meja Bantuan Teknikal Aras Pejabat</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded border border-amber-200">
+                                    Sedia Bertugas
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. PERKHIDMATAN SOKONGAN TEKNIKAL (6 KAD) ==================== -->
+    <section id="perkhidmatan" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-jkt-light text-jkt-royal text-xs font-bold uppercase tracking-wider mb-3">
+                    Skop Khidmat BTM • JKT
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-jkt-navy mb-4">
+                    Perkhidmatan Sokongan Teknikal ICT
+                </h2>
+                <p class="text-slate-600 text-base leading-relaxed">
+                    Bahagian Teknologi Maklumat menyediakan bantuan teknikal bersepadu bagi memastikan operasi penyampaian perkhidmatan jabatan dan PBT sentiasa lancar dan selamat.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Kad 1 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-jkt-royal hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-jkt-navy text-amber-400 flex items-center justify-center text-xl mb-5 group-hover:bg-jkt-royal transition">
+                        <i class="fa-solid fa-desktop"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-jkt-navy mb-2.5">
+                        Penyelenggaraan Perkakasan &amp; Komputer
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Diagnosis kerosakan serta pembaikan komputer meja (PC), komputer riba, pencetak rangkaian, pengimbas dokumen dan penyelenggaraan aset ICT kerajaan (Kew.PA).
+                    </p>
+                </div>
+
+                <!-- Kad 2 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-jkt-royal hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-jkt-navy text-amber-400 flex items-center justify-center text-xl mb-5 group-hover:bg-jkt-royal transition">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-jkt-navy mb-2.5">
+                        Rangkaian, Wi-Fi &amp; VPN Kerajaan
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Penyelesaian gangguan sambungan intranet pejabat, rangkaian MyGov*Net, titik akses Wi-Fi rasmi jabatan serta konfigurasi akses jauh (VPN) bagi tugasan luar.
+                    </p>
+                </div>
+
+                <!-- Kad 3 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-jkt-royal hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-jkt-navy text-amber-400 flex items-center justify-center text-xl mb-5 group-hover:bg-jkt-royal transition">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-jkt-navy mb-2.5">
+                        Sistem Aplikasi &amp; Portal JKT / PBT
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Bantuan teknikal pengguna bagi sistem teras seperti e-PBT, OSC 3.0 Plus, sistem pengurusan dalaman jabatan, pengurusan ID pengguna dan ralat pangkalan data.
+                    </p>
+                </div>
+
+                <!-- Kad 4 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-jkt-royal hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-jkt-navy text-amber-400 flex items-center justify-center text-xl mb-5 group-hover:bg-jkt-royal transition">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-jkt-navy mb-2.5">
+                        E-mel Rasmi &amp; Akaun Pengguna
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Pendaftaran akaun pegawai baharu, set semula kata laluan e-mel rasmi MyGovUC, kemas kini Direktori Aktif (Active Directory) dan pengurusan kebenaran akses.
+                    </p>
+                </div>
+
+                <!-- Kad 5 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-jkt-royal hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-jkt-navy text-amber-400 flex items-center justify-center text-xl mb-5 group-hover:bg-jkt-royal transition">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-jkt-navy mb-2.5">
+                        Keselamatan Siber &amp; Perlindungan Data
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Pemasangan dan kemas kini perisian antivirus berpusat, tampalan keselamatan sistem operasi, pembersihan perisian hasad serta tindak balas insiden keselamatan ICT.
+                    </p>
+                </div>
+
+                <!-- Kad 6 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-jkt-royal hover:shadow-lg transition group">
+                    <div class="w-12 h-12 rounded-xl bg-jkt-navy text-amber-400 flex items-center justify-center text-xl mb-5 group-hover:bg-jkt-royal transition">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="font-heading text-lg font-bold text-jkt-navy mb-2.5">
+                        Sokongan Teknikal Mesyuarat &amp; Sidang Video
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Persediaan teknikal bilik mesyuarat utama, persidangan video bersama PBT/Kementerian, sistem audio visual, projektor serta peminjaman peralatan ICT sementara.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. PIAGAM PELANGGAN & TAHAP PERKHIDMATAN (SLA) ==================== -->
+    <section id="sla" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-jkt-goldDark border border-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
+                    Komitmen Penyampaian Perkhidmatan
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-jkt-navy mb-4">
+                    Piagam Pelanggan &amp; Tahap Perkhidmatan (SLA)
+                </h2>
+                <p class="text-slate-600 text-base">
+                    Setiap tiket aduan yang didaftarkan akan diklasifikasikan mengikut tahap keutamaan bagi memastikan tindakan penyelesaian yang sistematik dan menepati masa.
+                </p>
+            </div>
+
+            <!-- Jadual SLA Responsif -->
+            <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-jkt-navy text-white text-xs sm:text-sm uppercase tracking-wider">
+                                <th class="py-4 px-6 font-bold">Tahap Keutamaan</th>
+                                <th class="py-4 px-6 font-bold">Definisi &amp; Contoh Insiden</th>
+                                <th class="py-4 px-6 font-bold">Masa Maklum Balas Awal</th>
+                                <th class="py-4 px-6 font-bold">Sasaran Penyelesaian</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm">
+                            <!-- Kritikal -->
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="py-4 px-6 whitespace-nowrap">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800 border border-rose-200">
+                                        <span class="w-2 h-2 rounded-full bg-rose-600"></span>
+                                        Tahap 1: Kritikal
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 text-slate-700">
+                                    Gangguan menyeluruh melibatkan pelayan utama, rangkaian internet aras/bangunan terputus, atau sistem e-PBT/OSC tergendala sepenuhnya.
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-jkt-navy whitespace-nowrap">
+                                    Dalam tempoh 15 minit
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-slate-800 whitespace-nowrap">
+                                    Dalam tempoh 4 jam bekerja
+                                </td>
+                            </tr>
+
+                            <!-- Tinggi -->
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="py-4 px-6 whitespace-nowrap">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200">
+                                        <span class="w-2 h-2 rounded-full bg-amber-600"></span>
+                                        Tahap 2: Tinggi
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 text-slate-700">
+                                    Kerosakan komputer pegawai pengurusan/operasi utama, gangguan sidang video rasmi, atau ralat akses sistem yang menghalang tugas mendesak.
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-jkt-navy whitespace-nowrap">
+                                    Dalam tempoh 30 minit
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-slate-800 whitespace-nowrap">
+                                    Dalam tempoh 1 hari bekerja
+                                </td>
+                            </tr>
+
+                            <!-- Sederhana -->
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="py-4 px-6 whitespace-nowrap">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-800 border border-blue-200">
+                                        <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+                                        Tahap 3: Sederhana
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 text-slate-700">
+                                    Masalah pencetak rangkaian, set semula kata laluan e-mel MyGovUC, pemasangan perisian kerja atau ralat komputer individu (masih ada alternatif).
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-jkt-navy whitespace-nowrap">
+                                    Dalam tempoh 1 jam
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-slate-800 whitespace-nowrap">
+                                    Dalam tempoh 2 hari bekerja
+                                </td>
+                            </tr>
+
+                            <!-- Rendah -->
+                            <tr class="hover:bg-slate-50 transition">
+                                <td class="py-4 px-6 whitespace-nowrap">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700 border border-slate-300">
+                                        <span class="w-2 h-2 rounded-full bg-slate-500"></span>
+                                        Tahap 4: Rendah
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6 text-slate-700">
+                                    Permohonan pinjaman peralatan ICT, khidmat nasihat teknikal, pendaftaran akaun pegawai baharu atau penempatan semula aset ICT.
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-jkt-navy whitespace-nowrap">
+                                    Dalam tempoh 2 jam
+                                </td>
+                                <td class="py-4 px-6 font-semibold text-slate-800 whitespace-nowrap">
+                                    Dalam tempoh 3 hari bekerja
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="bg-slate-50 px-6 py-3.5 border-t border-slate-200 text-xs text-slate-500 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-info text-jkt-royal"></i>
+                    <span>Nota: Tempoh penyelesaian tertakluk kepada waktu operasi rasmi pejabat dan tidak termasuk kes yang memerlukan perolehan alat ganti pihak pembekal.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. SOALAN LAZIM & PENYELESAIAN KENDIRI (FAQ) ==================== -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-jkt-light text-jkt-royal text-xs font-bold uppercase tracking-wider mb-3">
+                    Panduan Pantas Pengguna
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-jkt-navy mb-4">
+                    Soalan Lazim &amp; Penyelesaian Kendiri
+                </h2>
+                <p class="text-slate-600 text-base">
+                    Sila semak langkah semakan awal di bawah bagi mempercepatkan penyelesaian isu teknikal harian sebelum mendaftarkan tiket aduan.
+                </p>
+            </div>
+
+            <div class="space-y-4" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-bold text-jkt-navy text-sm sm:text-base">
+                        <span>1. Sambungan rangkaian internet / VPN pejabat terputus atau gagal disambungkan.</span>
+                        <i class="fa-solid fa-chevron-down text-jkt-gold transition-transform duration-200 shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Pastikan kabel rangkaian (LAN) di belakang komputer terpasang kemas dan lampu penunjuk pada port menyala. Bagi pengguna Wi-Fi atau VPN luar, tutup sambungan rangkaian buat seketika dan sambung semula selepas 10 saat. Sekiranya masih gagal, sila catat alamat IP komputer anda dan hantar aduan teknikal.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-bold text-jkt-navy text-sm sm:text-base">
+                        <span>2. Akaun e-mel rasmi MyGovUC terkunci atau terlupa kata laluan.</span>
+                        <i class="fa-solid fa-chevron-down text-jkt-gold transition-transform duration-200 shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Akaun MyGovUC akan dikunci sementara secara automatik sekiranya kata laluan salah dimasukkan melebihi 5 kali. Sila isi borang aduan di bawah dengan memilih kategori <strong>"E-mel MyGovUC &amp; Akaun"</strong> dan nyatakan alamat e-mel rasmi anda untuk tindakan set semula kata laluan oleh pentadbir sistem.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-bold text-jkt-navy text-sm sm:text-base">
+                        <span>3. Pencetak rangkaian (Network Printer) tidak dikesan atau memaparkan status "Offline".</span>
+                        <i class="fa-solid fa-chevron-down text-jkt-gold transition-transform duration-200 shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Semak paparan skrin pada mesin pencetak bagi memastikan tiada amaran kertas tersangkut (Paper Jam) atau kehabisan toner. Cuba mulakan semula (Restart) perkhidmatan <em>Print Spooler</em> atau komputer anda. Sekiranya dokumen masih tersangkut dalam giliran cetakan, hubungi juruteknik ICT untuk tetapan semula pemacu (driver).
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <button type="button" class="faq-btn w-full flex justify-between items-center p-5 text-left bg-slate-50 hover:bg-slate-100 transition font-bold text-jkt-navy text-sm sm:text-base">
+                        <span>4. Akses ke sistem aplikasi JKT / PBT (seperti e-PBT atau OSC 3.0 Plus) perlahan atau ralat.</span>
+                        <i class="fa-solid fa-chevron-down text-jkt-gold transition-transform duration-200 shrink-0 ml-4"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 bg-white text-slate-600 text-sm leading-relaxed border-t border-slate-200">
+                        Kosongkan cache pelayar web anda dengan menekan kekunci <strong>Ctrl + Shift + Delete</strong>, tutup pelayar sepenuhnya dan log masuk semula. Gunakan pelayar web versi terkini seperti Google Chrome atau Microsoft Edge. Jika ralat masih berlaku, sertakan tangkapan skrin (screenshot) mesej ralat semasa menghantar aduan.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. BORANG ADUAN & PERMOHONAN KHIDMAT TEKNIKAL ICT ==================== -->
+    <section id="borang-aduan" class="py-20 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-jkt-navy text-amber-400 text-xs font-bold uppercase tracking-wider mb-3">
+                    Pendaftaran Tiket Rasmi
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-jkt-navy mb-4">
+                    Borang Aduan &amp; Permohonan Khidmat Teknikal ICT
+                </h2>
+                <p class="text-slate-600 text-base max-w-2xl mx-auto">
+                    Sila lengkapkan maklumat di bawah dengan tepat. Butiran aduan akan dihantar terus ke peti masuk e-mel Meja Bantuan ICT untuk tindakan segera.
+                </p>
+            </div>
+
+            <!-- Kad Borang Korporat -->
+            <div class="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+                <!-- Header Kad Borang -->
+                <div class="bg-jkt-navy px-6 sm:px-10 py-5 border-b-4 border-jkt-gold flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-white">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-file-shield text-amber-400 text-xl"></i>
+                        <div>
+                            <h3 class="font-heading font-bold text-base sm:text-lg leading-tight">Borang Log Aduan Meja Bantuan ICT</h3>
+                            <p class="text-xs text-slate-300">Bahagian Teknologi Maklumat • Jabatan Kerajaan Tempatan</p>
+                        </div>
+                    </div>
+                    <span class="text-xs font-semibold bg-white/10 border border-white/20 px-3 py-1 rounded-lg text-amber-300 w-fit">
+                        Ruangan bertanda (*) wajib diisi
+                    </span>
+                </div>
+
+                <!-- Borang Penghantaran ke FormSubmit (mnasirmunawir@gmail.com) -->
+                <form id="ict-ticket-form" action="https://formsubmit.co/mnasirmunawir@gmail.com" method="POST" class="p-6 sm:p-10 space-y-6">
+                    
+                    <!-- Medan Tersembunyi FormSubmit -->
+                    <input type="hidden" name="_subject" value="TIKET ADUAN ICT [JKT-KPKT]: Permohonan Khidmat Teknikal Baharu">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <!-- Kotak Paparan Status Penghantaran -->
+                    <div id="form-status-box" class="hidden p-4 rounded-xl text-sm font-medium leading-relaxed"></div>
+
+                    <!-- Baris 1: Nama Penuh & Jawatan/Gred -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nama" class="block text-sm font-bold text-slate-800 mb-2">
+                                Nama Penuh Pegawai / Pengadu <span class="text-rose-600">*</span>
+                            </label>
+                            <input type="text" id="nama" name="Nama_Penuh_Pegawai" required placeholder="Contoh: Mohd Nasir bin Munawir"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                        </div>
+                        <div>
+                            <label for="jawatan" class="block text-sm font-bold text-slate-800 mb-2">
+                                Jawatan &amp; Gred <span class="text-slate-400 font-normal">(Pilihan)</span>
+                            </label>
+                            <input type="text" id="jawatan" name="Jawatan_dan_Gred" placeholder="Contoh: Penolong Pegawai Tadbir N29"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Baris 2: Bahagian / Unit / PBT & No. Siri Aset -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="bahagian" class="block text-sm font-bold text-slate-800 mb-2">
+                                Bahagian / Unit / PBT <span class="text-rose-600">*</span>
+                            </label>
+                            <input type="text" id="bahagian" name="Bahagian_Unit_PBT" required placeholder="Contoh: Bahagian Dasar & Perancangan / Aras 25"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                        </div>
+                        <div>
+                            <label for="aset" class="block text-sm font-bold text-slate-800 mb-2">
+                                No. Siri Aset / Kew.PA <span class="text-slate-400 font-normal">(Pilihan)</span>
+                            </label>
+                            <input type="text" id="aset" name="No_Siri_Aset_KewPA" placeholder="Contoh: KPKT/JKT/H/24/00123"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Baris 3: E-mel Rasmi & No. Telefon -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="email" class="block text-sm font-bold text-slate-800 mb-2">
+                                E-mel Rasmi / Perhubungan <span class="text-rose-600">*</span>
+                            </label>
+                            <input type="email" id="email" name="Emel_Pengadu" required placeholder="nama@kpkt.gov.my"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                        </div>
+                        <div>
+                            <label for="telefon" class="block text-sm font-bold text-slate-800 mb-2">
+                                No. Telefon Sambungan / Bimbit <span class="text-rose-600">*</span>
+                            </label>
+                            <input type="tel" id="telefon" name="No_Telefon_Sambungan" required placeholder="Contoh: 03-8891 4000 / 012-3456789"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Baris 4: Kategori Aduan & Tahap Keutamaan -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="kategori" class="block text-sm font-bold text-slate-800 mb-2">
+                                Kategori Aduan <span class="text-rose-600">*</span>
+                            </label>
+                            <select id="kategori" name="Kategori_Aduan" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                                <option value="" disabled selected>-- Sila Pilih Kategori Aduan --</option>
+                                <option value="Perkakasan Komputer & Pencetak">Perkakasan Komputer &amp; Pencetak</option>
+                                <option value="Rangkaian & Internet/VPN">Rangkaian &amp; Internet / VPN</option>
+                                <option value="Sistem Aplikasi JKT/PBT">Sistem Aplikasi JKT / PBT (e-PBT / OSC)</option>
+                                <option value="E-mel MyGovUC & Akaun">E-mel MyGovUC &amp; Akaun</option>
+                                <option value="Keselamatan Siber">Keselamatan Siber</option>
+                                <option value="Sokongan Teknikal Acara/Mesyuarat">Sokongan Teknikal Acara / Mesyuarat</option>
+                                <option value="Lain-lain">Lain-lain</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="keutamaan" class="block text-sm font-bold text-slate-800 mb-2">
+                                Tahap Keutamaan <span class="text-rose-600">*</span>
+                            </label>
+                            <select id="keutamaan" name="Tahap_Keutamaan" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm">
+                                <option value="Rendah">Rendah (Permohonan Biasa / Khidmat Nasihat)</option>
+                                <option value="Sederhana" selected>Sederhana (Mengganggu Tugasan Sebahagian)</option>
+                                <option value="Tinggi">Tinggi (Mendesak / Tugasan Utama Terjejas)</option>
+                                <option value="Kritikal">Kritikal (Sistem Utama / Rangkaian Terputus Sepenuhnya)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Baris 5: Keterangan Terperinci Masalah -->
+                    <div>
+                        <label for="penerangan" class="block text-sm font-bold text-slate-800 mb-2">
+                            Keterangan Terperinci Masalah <span class="text-rose-600">*</span>
+                        </label>
+                        <textarea id="penerangan" name="Keterangan_Masalah" rows="4" required placeholder="Sila nyatakan lokasi bilik/aras, gejala kerosakan, mesej ralat yang dipaparkan pada skrin, atau tarikh/masa keperluan teknikal..."
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-jkt-royal focus:border-jkt-royal outline-none transition text-slate-800 text-sm"></textarea>
+                    </div>
+
+                    <!-- Perakuan Ringkas -->
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 flex items-start gap-3">
+                        <i class="fa-solid fa-shield-check text-jkt-royal text-base mt-0.5"></i>
+                        <span>
+                            Maklumat yang dikemukakan akan direkodkan oleh Bahagian Teknologi Maklumat (JKT) bagi tujuan penyelarasan bantuan teknikal dan pemantauan tahap perkhidmatan (SLA).
+                        </span>
+                    </div>
+
+                    <!-- Butang Hantar & Alternatif Mailto -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <button type="submit" id="submit-btn" class="w-full sm:w-auto px-8 py-3.5 bg-jkt-royal hover:bg-jkt-navy text-white font-bold rounded-xl shadow-md transition flex items-center justify-center gap-2.5 cursor-pointer">
+                            <i class="fa-solid fa-paper-plane text-amber-400"></i>
+                            <span>Hantar Aduan ke Meja Bantuan</span>
+                        </button>
+
+                        <button type="button" id="mailto-fallback-btn" class="w-full sm:w-auto px-5 py-3.5 bg-white hover:bg-slate-50 text-jkt-navy text-sm font-semibold rounded-xl border border-slate-300 transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-envelope text-jkt-gold"></i>
+                            <span>Hantar Melalui Aplikasi E-mel</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. FOOTER RASMI JABATAN ==================== -->
+    <footer class="bg-jkt-navy text-slate-300 border-t-4 border-jkt-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 pb-10 border-b border-slate-700/80">
+                
+                <!-- Kolum 1: Maklumat Jabatan -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-white/10 border border-jkt-gold/60 flex items-center justify-center text-amber-400 shrink-0">
+                            <i class="fa-solid fa-landmark text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-bold text-white text-base leading-tight">Jabatan Kerajaan Tempatan (JKT)</h3>
+                            <p class="text-xs text-amber-400">Kementerian Perumahan dan Kerajaan Tempatan</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                        Aras 25 - 29, No. 51, Persiaran Perdana, Presint 4,<br>
+                        62100 Putrajaya, Wilayah Persekutuan Putrajaya.
+                    </p>
+                    <p class="text-xs text-slate-400">
+                        Bahagian Teknologi Maklumat • Unit Meja Bantuan &amp; Operasi Teknikal ICT
+                    </p>
+                </div>
+
+                <!-- Kolum 2: Pautan Pantas -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4 border-l-2 border-jkt-gold pl-3">
+                        Pautan Pantas Portal
+                    </h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#utama" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-jkt-gold"></i> Laman Utama</a></li>
+                        <li><a href="#perkhidmatan" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-jkt-gold"></i> Skop Perkhidmatan ICT</a></li>
+                        <li><a href="#sla" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-jkt-gold"></i> Piagam Pelanggan &amp; SLA</a></li>
+                        <li><a href="#faq" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-jkt-gold"></i> Soalan Lazim &amp; Panduan Kendiri</a></li>
+                        <li><a href="#borang-aduan" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-jkt-gold"></i> Borang Aduan Teknikal ICT</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolum 3: Maklumat Perhubungan Meja Bantuan -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4 border-l-2 border-jkt-gold pl-3">
+                        Hubungi Meja Bantuan ICT
+                    </h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone-volume text-amber-400 mt-1"></i>
+                            <div>
+                                <span class="block text-xs text-slate-400">Talian Meja Bantuan:</span>
+                                <span class="font-semibold text-white">03-8891 4000 (Samb. ICT)</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope text-amber-400 mt-1"></i>
+                            <div>
+                                <span class="block text-xs text-slate-400">E-mel Rasmi Aduan:</span>
+                                <a href="mailto:mnasirmunawir@gmail.com" class="font-semibold text-white hover:text-amber-300 transition">mnasirmunawir@gmail.com</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-clock text-amber-400 mt-1"></i>
+                            <div>
+                                <span class="block text-xs text-slate-400">Waktu Operasi:</span>
+                                <span class="text-slate-200">Isnin - Jumaat (8.00 Pagi - 5.00 Petang)</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bar Hak Cipta Bawah -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 text-center sm:text-left">
+                <p>Hak Cipta Terpelihara &copy; 2026 Jabatan Kerajaan Tempatan. Paparan terbaik menggunakan pelayar terkini.</p>
+                <p class="text-slate-500">Sistem Khidmat Teknikal ICT • JKT KPKT</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SKRIP INTERAKTIF JAVASCRIPT ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Kawalan Menu Mudah Alih
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                mobileMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // 2. Kawalan Accordion Soalan Lazim (FAQ)
+            const faqButtons = document.querySelectorAll('.faq-btn');
+            faqButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('i');
+                    
+                    document.querySelectorAll('.faq-content').forEach(otherContent => {
+                        if (otherContent !== content && !otherContent.classList.contains('hidden')) {
+                            otherContent.classList.add('hidden');
+                            otherContent.previousElementSibling.querySelector('i').classList.remove('rotate-180');
+                        }
+                    });
+
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+
+            // 3. Pengurusan Penghantaran Borang (FormSubmit AJAX + Notis Pengaktifan + Alternatif Mailto)
+            const form = document.getElementById('ict-ticket-form');
+            const statusBox = document.getElementById('form-status-box');
+            const submitBtn = document.getElementById('submit-btn');
+            const mailtoBtn = document.getElementById('mailto-fallback-btn');
+
+            function showStatusMessage(type, htmlContent) {
+                statusBox.classList.remove(
+                    'hidden',
+                    'bg-emerald-50', 'text-emerald-900', 'border-emerald-300',
+                    'bg-amber-50', 'text-amber-900', 'border-amber-300',
+                    'bg-blue-50', 'text-blue-900', 'border-blue-300'
+                );
+                statusBox.classList.add('border');
+
+                if (type === 'success') {
+                    statusBox.classList.add('bg-emerald-50', 'text-emerald-900', 'border-emerald-300');
+                } else if (type === 'warning') {
+                    statusBox.classList.add('bg-amber-50', 'text-amber-900', 'border-amber-300');
+                } else {
+                    statusBox.classList.add('bg-blue-50', 'text-blue-900', 'border-blue-300');
+                }
+
+                statusBox.innerHTML = htmlContent;
+                statusBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+
+            if (form) {
+                form.addEventListener('submit', async function (e) {
+                    e.preventDefault();
+
+                    const originalBtnHTML = submitBtn.innerHTML;
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin text-amber-400"></i> <span>Sedang Menghantar Tiket...</span>`;
+
+                    showStatusMessage('loading', `
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-notch fa-spin text-jkt-royal text-lg"></i>
+                            <span>Sila tunggu sebentar, sistem sedang menghantar log aduan anda ke Meja Bantuan ICT...</span>
+                        </div>
+                    `);
+
+                    const actionUrl = form.getAttribute('action').replace('formsubmit.co/', 'formsubmit.co/ajax/');
+                    const formData = new FormData(form);
+
+                    try {
+                        const response = await fetch(actionUrl, {
+                            method: 'POST',
+                            body: formData,
+                            headers: {
+                                'Accept': 'application/json'
+                            }
+                        });
+
+                        const result = await response.json();
+
+                        if (response.ok && (result.success === "true" || result.success === true)) {
+                            showStatusMessage('success', `
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-circle-check text-emerald-600 text-xl mt-0.5"></i>
+                                    <div>
+                                        <p class="font-bold">Tiket Aduan Berjaya Dihantar!</p>
+                                        <p class="text-xs mt-1 text-emerald-800">Butiran aduan anda telah dihantar ke e-mel Meja Bantuan ICT (<strong>mnasirmunawir@gmail.com</strong>). Pasukan teknikal akan memberi maklum balas mengikut Piagam Pelanggan (SLA).</p>
+                                    </div>
+                                </div>
+                            `);
+                            form.reset();
+                        } else {
+                            showStatusMessage('warning', `
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-triangle-exclamation text-amber-600 text-xl mt-0.5"></i>
+                                    <div>
+                                        <p class="font-bold">Pengesahan E-mel Penerima Diperlukan (Kali Pertama)</p>
+                                        <p class="text-xs mt-1 text-amber-800">Sekiranya ini penghantaran pertama pada domain baharu, sila semak peti masuk <strong>mnasirmunawir@gmail.com</strong> untuk klik pautan pengaktifan FormSubmit, atau klik butang <strong>"Hantar Melalui Aplikasi E-mel"</strong> di bawah untuk menghantar terus.</p>
+                                    </div>
+                                </div>
+                            `);
+                        }
+                    } catch (error) {
+                        showStatusMessage('warning', `
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-triangle-exclamation text-amber-600 text-xl mt-0.5"></i>
+                                <div>
+                                    <p class="font-bold">Sambungan Penghantaran Automatik Tergendala</p>
+                                    <p class="text-xs mt-1 text-amber-800">Sila pastikan laman web dibuka melalui domain web rasmi (HTTPS) dan e-mel penerima telah diaktifkan. Sebagai alternatif pantas, klik butang <strong>"Hantar Melalui Aplikasi E-mel"</strong> di bawah.</p>
+                                </div>
+                            </div>
+                        `);
+                    } finally {
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnHTML;
+                    }
+                });
+            }
+
+            // Butang Alternatif Mailto
+            if (mailtoBtn) {
+                mailtoBtn.addEventListener('click', () => {
+                    const nama = document.getElementById('nama').value.trim() || '-';
+                    const jawatan = document.getElementById('jawatan').value.trim() || '-';
+                    const bahagian = document.getElementById('bahagian').value.trim() || '-';
+                    const aset = document.getElementById('aset').value.trim() || '-';
+                    const email = document.getElementById('email').value.trim() || '-';
+                    const telefon = document.getElementById('telefon').value.trim() || '-';
+                    const kategori = document.getElementById('kategori').value || 'Umum';
+                    const keutamaan = document.getElementById('keutamaan').value || 'Sederhana';
+                    const penerangan = document.getElementById('penerangan').value.trim() || '-';
+
+                    const subject = encodeURIComponent(`[Aduan ICT JKT - ${keutamaan}] ${kategori} - ${nama}`);
+                    const body = encodeURIComponent(
+                        `Assalamualaikum & Salam Sejahtera,\n` +
+                        `Bahagian Teknologi Maklumat, Jabatan Kerajaan Tempatan (JKT)\n\n` +
+                        `Berikut adalah maklumat aduan khidmat teknikal ICT untuk tindakan pihak tuan/puan:\n\n` +
+                        `• Nama Penuh Pegawai: ${nama}\n` +
+                        `• Jawatan & Gred: ${jawatan}\n` +
+                        `• Bahagian / Unit / PBT: ${bahagian}\n` +
+                        `• No. Siri Aset / Kew.PA: ${aset}\n` +
+                        `• E-mel Pengadu: ${email}\n` +
+                        `• No. Telefon / Sambungan: ${telefon}\n` +
+                        `• Kategori Aduan: ${kategori}\n` +
+                        `• Tahap Keutamaan: ${keutamaan}\n\n` +
+                        `Keterangan Terperinci Masalah:\n${penerangan}\n\n` +
+                        `Sekian, terima kasih.`
+                    );
+
+                    window.location.href = `mailto:mnasirmunawir@gmail.com?subject=${subject}&body=${body}`;
+                });
+            }
+        });
+    </script>
+</body>
+</html>
